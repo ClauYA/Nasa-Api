@@ -27,3 +27,7 @@ The application uses NASA’s API to retrieve and display the image or video, ti
 - Improve my UI
 - Add buttoms for previous and next date
 - Random day
+
+**live demo**
+
+https://clauya.github.io/Nasa-Api/
