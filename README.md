@@ -1,7 +1,13 @@
 # 🚀 Project: Simple NASA API
 
+![homepage](assets/homepage.png)
+
 ### Goal: Enable your user to enter a date and return the picture/video of the day from NASA's API
 The application uses NASA’s API to retrieve and display the image or video, title, date, and explanation associated with the selected day.
+
+## live Demo
+
+[live site](https://clauya.github.io/complex-nasa-weather/)
 
 ## How It Works
 - User selects a date
