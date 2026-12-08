@@ -7,7 +7,7 @@ The application uses NASA’s API to retrieve and display the image or video, ti
 
 ## live Demo
 
-([live site](https://clauya.github.io/Nasa-Api/)/)
+([View site](https://clauya.github.io/Nasa-Api/))
 
 ## How It Works
 - User selects a date
